@@ -12,6 +12,7 @@ Stuff
 -   [https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -   [https://www.youtube.com/watch?v=5AFgg6C7hxg](https://www.youtube.com/watch?v=5AFgg6C7hxg)
 - http://grauonline.de/wordpress/?page_id=1233
+- https://www.youtube.com/watch?v=eJZXRncGaGM
 
 ## TF-Luna Git repos
 
