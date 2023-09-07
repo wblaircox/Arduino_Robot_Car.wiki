@@ -2,7 +2,7 @@ Welcome to the Arduino_Robot_Car wiki!
 
 ## LIDAR
 
-Stuff
+Instructions - https://github.com/iliasam/OpenSimpleLidar/wiki
 
 -   Benewake Lidar TF-Luna Operation Demonstration - [https://www.youtube.com/watch?v=06PvPWcpEhk](https://www.youtube.com/watch?v=06PvPWcpEhk)
 -   [http://en.benewake.com/TFLuna/index\_proid\_328.html](http://en.benewake.com/TFLuna/index_proid_328.html)
