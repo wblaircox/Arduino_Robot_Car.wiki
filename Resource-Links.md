@@ -35,4 +35,5 @@ Stuff
 
 Stuff
 
--   [https://www.youtube.com/@kevinmcaleer28](https://www.youtube.com/@kevinmcaleer28)
+- Easy SLAM with ROS using slam_toolbox:   https://www.youtube.com/watch?v=ZaiA3hWaRzE
+- [https://www.youtube.com/@kevinmcaleer28](https://www.youtube.com/@kevinmcaleer28)
